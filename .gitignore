@@ -1,0 +1,55 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Runtime logs
+*.log
+
+# Large or generated project artifacts
+models/*
+!models/.gitkeep
+outputs/*
+!outputs/.gitkeep
+!outputs/eval/
+!outputs/infer/
+!outputs/measure/
+!outputs/train/
+!outputs/vis/
+outputs/eval/*
+outputs/infer/*
+outputs/measure/*
+outputs/train/*
+outputs/vis/*
+!outputs/eval/.gitkeep
+!outputs/infer/.gitkeep
+!outputs/measure/.gitkeep
+!outputs/train/.gitkeep
+!outputs/vis/.gitkeep
+
+# Local datasets can be large or private.
+data/images/*
+data/masks/*
+data/reports/*
+data/splits/*
+!data/images/.gitkeep
+!data/masks/.gitkeep
+!data/reports/.gitkeep
+!data/splits/.gitkeep
+
+# Model exports
+*.pth
+*.pt
+*.onnx
+*.engine

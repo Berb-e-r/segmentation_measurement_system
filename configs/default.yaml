@@ -1,0 +1,26 @@
+project_name: segmentation_measurement_system
+
+data:
+  images_dir: data/images
+  masks_dir: data/masks
+  splits_dir: data/splits
+  reports_dir: data/reports
+
+model:
+  name: unet
+  num_classes: 1
+
+train:
+  epochs: 20
+  batch_size: 4
+  learning_rate: 0.001
+  image_size: 512
+  device: auto
+  threshold: 0.5
+
+eval:
+  batch_size: 2
+  threshold: 0.5
+
+infer:
+  threshold: 0.5
